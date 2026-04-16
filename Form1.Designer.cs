@@ -34,6 +34,9 @@
             txtLeftDir = new TextBox();
             panel2 = new Panel();
             lvwLeftDir = new ListView();
+            name_left = new ColumnHeader();
+            size_left = new ColumnHeader();
+            data_left = new ColumnHeader();
             panel1 = new Panel();
             btnCopyFromLeft = new Button();
             lblAppName = new Label();
@@ -42,14 +45,11 @@
             txtRightDir = new TextBox();
             panel3 = new Panel();
             lvwRightDir = new ListView();
-            panel4 = new Panel();
-            btnCopyFromRight = new Button();
             name_right = new ColumnHeader();
             size_right = new ColumnHeader();
             data_right = new ColumnHeader();
-            name_left = new ColumnHeader();
-            size_left = new ColumnHeader();
-            data_left = new ColumnHeader();
+            panel4 = new Panel();
+            btnCopyFromRight = new Button();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
             splitContainer1.Panel2.SuspendLayout();
@@ -89,7 +89,7 @@
             panel5.Controls.Add(btnLeftDir);
             panel5.Controls.Add(txtLeftDir);
             panel5.Dock = DockStyle.Top;
-            panel5.Location = new Point(0, 129);
+            panel5.Location = new Point(0, 96);
             panel5.Name = "panel5";
             panel5.Size = new Size(499, 63);
             panel5.TabIndex = 3;
@@ -119,9 +119,9 @@
             panel2.BackColor = Color.Yellow;
             panel2.Controls.Add(lvwLeftDir);
             panel2.Dock = DockStyle.Fill;
-            panel2.Location = new Point(0, 129);
+            panel2.Location = new Point(0, 96);
             panel2.Name = "panel2";
-            panel2.Size = new Size(499, 353);
+            panel2.Size = new Size(499, 386);
             panel2.TabIndex = 2;
             // 
             // lvwLeftDir
@@ -133,10 +133,25 @@
             lvwLeftDir.GridLines = true;
             lvwLeftDir.Location = new Point(3, 69);
             lvwLeftDir.Name = "lvwLeftDir";
-            lvwLeftDir.Size = new Size(493, 281);
+            lvwLeftDir.Size = new Size(493, 314);
             lvwLeftDir.TabIndex = 0;
             lvwLeftDir.UseCompatibleStateImageBehavior = false;
             lvwLeftDir.View = View.Details;
+            // 
+            // name_left
+            // 
+            name_left.Text = "이름";
+            name_left.Width = 200;
+            // 
+            // size_left
+            // 
+            size_left.Text = "크기";
+            size_left.Width = 100;
+            // 
+            // data_left
+            // 
+            data_left.Text = "수정일";
+            data_left.Width = 160;
             // 
             // panel1
             // 
@@ -146,7 +161,7 @@
             panel1.Dock = DockStyle.Top;
             panel1.Location = new Point(0, 0);
             panel1.Name = "panel1";
-            panel1.Size = new Size(499, 129);
+            panel1.Size = new Size(499, 96);
             panel1.TabIndex = 1;
             // 
             // btnCopyFromLeft
@@ -177,7 +192,7 @@
             panel6.Controls.Add(btnRightDir);
             panel6.Controls.Add(txtRightDir);
             panel6.Dock = DockStyle.Top;
-            panel6.Location = new Point(0, 129);
+            panel6.Location = new Point(0, 96);
             panel6.Name = "panel6";
             panel6.Size = new Size(525, 63);
             panel6.TabIndex = 6;
@@ -207,9 +222,9 @@
             panel3.BackColor = Color.Lime;
             panel3.Controls.Add(lvwRightDir);
             panel3.Dock = DockStyle.Fill;
-            panel3.Location = new Point(0, 129);
+            panel3.Location = new Point(0, 96);
             panel3.Name = "panel3";
-            panel3.Size = new Size(525, 353);
+            panel3.Size = new Size(525, 386);
             panel3.TabIndex = 5;
             // 
             // lvwRightDir
@@ -221,30 +236,10 @@
             lvwRightDir.GridLines = true;
             lvwRightDir.Location = new Point(3, 69);
             lvwRightDir.Name = "lvwRightDir";
-            lvwRightDir.Size = new Size(519, 281);
+            lvwRightDir.Size = new Size(519, 314);
             lvwRightDir.TabIndex = 1;
             lvwRightDir.UseCompatibleStateImageBehavior = false;
             lvwRightDir.View = View.Details;
-            // 
-            // panel4
-            // 
-            panel4.BackColor = Color.FromArgb(192, 255, 192);
-            panel4.Controls.Add(btnCopyFromRight);
-            panel4.Dock = DockStyle.Top;
-            panel4.Location = new Point(0, 0);
-            panel4.Name = "panel4";
-            panel4.Size = new Size(525, 129);
-            panel4.TabIndex = 4;
-            // 
-            // btnCopyFromRight
-            // 
-            btnCopyFromRight.Font = new Font("맑은 고딕", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 129);
-            btnCopyFromRight.Location = new Point(17, 22);
-            btnCopyFromRight.Name = "btnCopyFromRight";
-            btnCopyFromRight.Size = new Size(78, 32);
-            btnCopyFromRight.TabIndex = 3;
-            btnCopyFromRight.Text = "<<<";
-            btnCopyFromRight.UseVisualStyleBackColor = true;
             // 
             // name_right
             // 
@@ -261,20 +256,25 @@
             data_right.Text = "수정일";
             data_right.Width = 160;
             // 
-            // name_left
+            // panel4
             // 
-            name_left.Text = "이름";
-            name_left.Width = 200;
+            panel4.BackColor = Color.FromArgb(192, 255, 192);
+            panel4.Controls.Add(btnCopyFromRight);
+            panel4.Dock = DockStyle.Top;
+            panel4.Location = new Point(0, 0);
+            panel4.Name = "panel4";
+            panel4.Size = new Size(525, 96);
+            panel4.TabIndex = 4;
             // 
-            // size_left
+            // btnCopyFromRight
             // 
-            size_left.Text = "크기";
-            size_left.Width = 100;
-            // 
-            // data_left
-            // 
-            data_left.Text = "수정일";
-            data_left.Width = 160;
+            btnCopyFromRight.Font = new Font("맑은 고딕", 10.2F, FontStyle.Bold, GraphicsUnit.Point, 129);
+            btnCopyFromRight.Location = new Point(17, 22);
+            btnCopyFromRight.Name = "btnCopyFromRight";
+            btnCopyFromRight.Size = new Size(78, 32);
+            btnCopyFromRight.TabIndex = 3;
+            btnCopyFromRight.Text = "<<<";
+            btnCopyFromRight.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
