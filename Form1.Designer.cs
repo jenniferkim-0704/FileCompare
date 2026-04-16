@@ -44,6 +44,12 @@
             lvwRightDir = new ListView();
             panel4 = new Panel();
             btnCopyFromRight = new Button();
+            name_right = new ColumnHeader();
+            size_right = new ColumnHeader();
+            data_right = new ColumnHeader();
+            name_left = new ColumnHeader();
+            size_left = new ColumnHeader();
+            data_left = new ColumnHeader();
             ((System.ComponentModel.ISupportInitialize)splitContainer1).BeginInit();
             splitContainer1.Panel1.SuspendLayout();
             splitContainer1.Panel2.SuspendLayout();
@@ -122,11 +128,15 @@
             // 
             lvwLeftDir.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             lvwLeftDir.BackColor = SystemColors.Window;
+            lvwLeftDir.Columns.AddRange(new ColumnHeader[] { name_left, size_left, data_left });
+            lvwLeftDir.FullRowSelect = true;
+            lvwLeftDir.GridLines = true;
             lvwLeftDir.Location = new Point(3, 69);
             lvwLeftDir.Name = "lvwLeftDir";
             lvwLeftDir.Size = new Size(493, 281);
             lvwLeftDir.TabIndex = 0;
             lvwLeftDir.UseCompatibleStateImageBehavior = false;
+            lvwLeftDir.View = View.Details;
             // 
             // panel1
             // 
@@ -206,11 +216,15 @@
             // 
             lvwRightDir.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             lvwRightDir.BackColor = SystemColors.Window;
+            lvwRightDir.Columns.AddRange(new ColumnHeader[] { name_right, size_right, data_right });
+            lvwRightDir.FullRowSelect = true;
+            lvwRightDir.GridLines = true;
             lvwRightDir.Location = new Point(3, 69);
             lvwRightDir.Name = "lvwRightDir";
             lvwRightDir.Size = new Size(519, 281);
             lvwRightDir.TabIndex = 1;
             lvwRightDir.UseCompatibleStateImageBehavior = false;
+            lvwRightDir.View = View.Details;
             // 
             // panel4
             // 
@@ -231,6 +245,36 @@
             btnCopyFromRight.TabIndex = 3;
             btnCopyFromRight.Text = "<<<";
             btnCopyFromRight.UseVisualStyleBackColor = true;
+            // 
+            // name_right
+            // 
+            name_right.Text = "이름";
+            name_right.Width = 200;
+            // 
+            // size_right
+            // 
+            size_right.Text = "크기";
+            size_right.Width = 100;
+            // 
+            // data_right
+            // 
+            data_right.Text = "수정일";
+            data_right.Width = 160;
+            // 
+            // name_left
+            // 
+            name_left.Text = "이름";
+            name_left.Width = 200;
+            // 
+            // size_left
+            // 
+            size_left.Text = "크기";
+            size_left.Width = 100;
+            // 
+            // data_left
+            // 
+            data_left.Text = "수정일";
+            data_left.Width = 160;
             // 
             // Form1
             // 
@@ -275,5 +319,11 @@
         private Button btnCopyFromRight;
         private ListView lvwLeftDir;
         private ListView lvwRightDir;
+        private ColumnHeader name_right;
+        private ColumnHeader size_right;
+        private ColumnHeader data_right;
+        private ColumnHeader name_left;
+        private ColumnHeader size_left;
+        private ColumnHeader data_left;
     }
 }
